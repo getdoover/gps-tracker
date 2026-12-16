@@ -67,7 +67,7 @@ has no effect.
 | **Notify When Moved Away** | `notify_on_move` | Send a notification when a good fix is beyond the alert distance from the reference point | `false` |
 | **Alert Distance** | `move_alert_distance_m` | Metres from the reference point beyond which the notification is sent | `500.0` |
 | **Location Update Distance** *(advanced)* | `location_min_move_m` | Only update the map location when a fix has moved at least this many metres from the last one published, so jitter on a parked machine does not fill its track. `0` publishes every good fix | `2.0` |
-| **Subscription** *(advanced)* | `dv_proc_subscriptions` | Channels whose messages invoke the processor | `["io_state"]` |
+| **Subscription** *(advanced)* | `dv_proc_subscriptions` | Channels whose messages invoke the processor | `["io_state:onmessagecreate"]` |
 
 The minimum-satellites and maximum-HDOP checks apply only when the source sends that value.
 

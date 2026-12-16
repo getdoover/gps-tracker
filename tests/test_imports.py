@@ -32,7 +32,7 @@ def test_config_schema_keys():
     ):
         assert props[key]["default"] == ""
         assert "automatic address" in props[key]["description"]
-    assert props["dv_proc_subscriptions"]["default"] == ["io_state"]
+    assert props["dv_proc_subscriptions"]["default"] == ["io_state:onmessagecreate"]
 
 
 def test_notifications_schema():
